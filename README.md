@@ -1,5 +1,10 @@
 # Canvas Menu · 画布式菜单模组 + 指令中心
 
+<p align="center">
+  <img src="assets/images/banner.png" alt="CanvasMenu 宣传图" width="820">
+</p>
+
+
 > 我们做的不是「更好看的背包」，而是 **Minecraft 的画布操作系统** —— 把翻箱子变成逛展，把格子变成卡片，把界面变成一整块会呼吸的画布。
 
 一个面向 **Minecraft 1.21.11 / Fabric / Java 21** 的**纯客户端**模组：把传统格子菜单改造为一体化画布 UI，并内置一个 **指令中心（Command Center）** —— 9 大分类、31 条内置指令、41 张统一风格贴图卡片，点击即可把指令填入聊天栏。另含 GitHub Release 自动更新全链路。
@@ -7,6 +12,13 @@
 设计信条：**留白优先、层级分明、单一强调色、动效克制、信息如藏品般被陈列。**
 
 ---
+
+## 效果预览
+
+<p align="center">
+  <img src="assets/images/demo.png" alt="CanvasMenu 演示图" width="720">
+</p>
+
 
 ## 0. 截图
 
